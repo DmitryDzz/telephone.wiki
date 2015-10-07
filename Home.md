@@ -1,3 +1,3 @@
 Welcome to the telephone wiki!
 
-[GSM/GPRS shield](GSM/GPRS shield) info.
+[GSM shield](GSM shield) info.
