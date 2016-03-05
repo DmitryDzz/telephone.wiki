@@ -1,7 +1,7 @@
-Schematic:
-![Bell controller schematic](https://cloud.githubusercontent.com/assets/1957839/13547346/44197014-e2e0-11e5-8686-6a330f618632.png)
+Arduino Uno is used as a square wave generator. The Arduino sketch sample is named [bell_test](https://github.com/DmitryDzz/telephone/tree/master/bell_test). Fritzing sample is named [bell-booster.fzz](https://github.com/DmitryDzz/telephone/blob/master/documents/booster/bell-booster.fzz).
 
-Arduino Uno is used as a square wave generator.
+Here is the schematic:
+![Bell controller schematic](https://cloud.githubusercontent.com/assets/1957839/13547346/44197014-e2e0-11e5-8686-6a330f618632.png)
 
 **Pin 8** — high frequency signal for voltage booster. The signal depends on L1 inductor. The goal is to boost 7.4 DC volts up to 60–80 AC volts on L2 load (bell coil). My L1 inductor has R29.5×19×14.9 ferrite toroid core (B64290-L647-X87, N87) with 450 turns on 0.5 mm enameled copper wire. The maximum voltage on the load was at 4.2 kHz and 89.6% duty cycle.
 
