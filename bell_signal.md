@@ -1,6 +1,6 @@
-The telephone's power source is Li-Po 7.4V accumulator. That is not enough to power the phone's bell. It ... at least 60
+The telephone's power source is Li-Po 7.4V accumulator. This voltage is not enough to power the phone's bell. To modulate sound the bell coil requires at least 50 volts, AC, 25 Hz. So we have to add a DC-DC boost converter and a transistor bridge to convert DC to AC.
 
-Arduino Uno is used as a square wave generator. The Arduino sketch sample is named [bell_test](https://github.com/DmitryDzz/telephone/tree/master/bell_test). Fritzing sample is named [bell-booster.fzz](https://github.com/DmitryDzz/telephone/blob/master/documents/booster/bell-booster.fzz).
+To simplify the schematic we can use Arduino Uno as high frequency square wave generator for boost converter and as a low frequency (25 Hz) generator for DC-AC converting. The Arduino sketch sample is named [bell_test](https://github.com/DmitryDzz/telephone/tree/master/bell_test). Fritzing sample is named [bell-booster.fzz](https://github.com/DmitryDzz/telephone/blob/master/documents/booster/bell-booster.fzz).
 
 Here is the schematic:
 ![Bell controller schematic](https://cloud.githubusercontent.com/assets/1957839/13547346/44197014-e2e0-11e5-8686-6a330f618632.png)
