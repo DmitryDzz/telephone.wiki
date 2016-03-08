@@ -3,7 +3,7 @@
 * Bell sound modulation [info](Bell sound modulation info).
 
 # My plan
-1. Box photo.
+1. ~~Box photo.~~
 1. Phone photos.
 1. Bell booster breadboard photo.
 1. Inside the telephone photo.
